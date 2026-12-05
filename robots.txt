@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://atindahhillary.github.io/my-profile-/sitemap.xml
+Sitemap: https://atindahhillary.github.io/sitemap.xml

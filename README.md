@@ -7,7 +7,7 @@ be shared with recruiters, funders and collaborators.
 Each part of the profile is its own page, reachable from the menu bar on every page. The home page
 carries the hero, the impact band and a card per page.
 
-**Live site:** https://atindahhillary.github.io/my-profile-/
+**Live site:** https://atindahhillary.github.io/
 
 No build step, no dependencies, no framework. Plain HTML, CSS and JavaScript.
 
@@ -115,8 +115,8 @@ list ever gets unwieldy, move the media into `assets/img/` and update the `src` 
 ## Preview locally
 
 ```bash
-git clone https://github.com/atindahhillary/my-profile-.git
-cd my-profile-
+git clone https://github.com/atindahhillary/atindahhillary.github.io.git
+cd atindahhillary.github.io
 python3 -m http.server 8080
 # open http://localhost:8080
 ```
@@ -160,7 +160,7 @@ for the layout, and about 1 MB for every image on the page combined.
 ## Built-in behaviour worth knowing
 
 - **Social previews.** Open Graph and Twitter Card tags in `<head>` control how links look when shared
-  on LinkedIn, WhatsApp or X. They point at absolute `https://atindahhillary.github.io/my-profile-/` URLs,
+  on LinkedIn, WhatsApp or X. They point at absolute `https://atindahhillary.github.io/` URLs,
   so update them if the site ever moves to a custom domain.
 - **Structured data.** A `schema.org/Person` JSON-LD block helps search engines identify the profile.
 - **Accessibility.** Skip link, keyboard focus outlines, labelled mobile nav, and full
