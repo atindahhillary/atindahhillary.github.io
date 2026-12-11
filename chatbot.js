@@ -40,13 +40,13 @@
     {
       id: 'impact',
       keys: ['numbers', 'impact', 'results', 'metrics', 'stats', 'reach', 'how many', 'evidence', 'proof', 'outcomes'],
-      reply: "The headline figures: 5,000+ learners reached, 798+ teachers trained across 23+ schools, a 95% pass rate in the most recent cohort, 20 fellows in mentoring right now, 300+ girls mentored into STEM, and a KES 25M annual programme budget under management. Backend platforms he built earlier serve 50,000+ users.",
+      reply: "The headline figures: 5,000+ learners reached, 798+ teachers trained across 23+ schools, a 100% pass rate in the most recent cohort, 20 fellows in mentoring right now, 300+ girls mentored into STEM, and a KES 25M annual programme budget under management. Backend platforms he built earlier serve 50,000+ users.",
       chips: ['Tell me about the academy', 'How does he measure impact?', 'Can I hire him?']
     },
     {
       id: 'current',
       keys: ['now', 'current', 'currently', 'present', 'today', 'latest role', 'working on', 'hpf', 'academy', 'fellowship', 'mara', 'maasai', 'aitong', 'designed', 'who built', 'who created', 'fellows', 'trainees'],
-      reply: "He designed and leads the HPF ICT Academy in Aitong, Maasai Mara as Skills Development Program Lead. It is a learn-to-earn fellowship for pastoralist youth across three tracks: web development, cybersecurity and data analytics. Fellows arrive having never used a computer and leave working in the field they trained in. A cohort of 26 fellows came all the way through to paid work online: 95% passed, 86% finished, graduates now earn verified income on digital work platforms, and the cohort rated the programme 4.1/5. He is mentoring 20 fellows in the live cohort, 11 in full-stack development (MERN) and 9 in data analytics and AI, who build for problems in their own community: climate change, employability and mental health. He manages the KES 25M annual budget behind it.",
+      reply: "He designed and leads the HPF ICT Academy in Aitong, Maasai Mara as Skills Development Program Lead. It is a learn-to-earn fellowship for pastoralist youth across three tracks: web development, cybersecurity and data analytics. Fellows arrive having never used a computer and leave working in the field they trained in. A cohort of 20 fellows came all the way through to paid work online: all 20 passed with employable skills, graduates now earn verified income on digital work platforms, and the cohort rated the programme 4.1/5. He is mentoring 20 fellows in the live cohort, 11 in full-stack development (MERN) and 9 in data analytics and AI, who build for problems in their own community: climate change, employability and mental health. He manages the KES 25M annual budget behind it.",
       link: { href: 'experience.html', label: 'See the full experience' },
       chips: ['What did he do before?', 'How does he measure impact?', 'Can I hire him?']
     },
