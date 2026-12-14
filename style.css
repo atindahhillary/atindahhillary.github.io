@@ -1738,6 +1738,4 @@ main:focus,
 .voice-card-long blockquote::before,
 .voice-card-long blockquote::after { content: none; }
 .voice-card-long blockquote p { margin: 0 0 12px; }
-.voice-card-long blockquote p:first-child::before { content: '\201C'; }
 .voice-card-long blockquote p:last-child { margin-bottom: 0; }
-.voice-card-long blockquote p:last-child::after { content: '\201D'; }
