@@ -1739,3 +1739,14 @@ main:focus,
 .voice-card-long blockquote::after { content: none; }
 .voice-card-long blockquote p { margin: 0 0 12px; }
 .voice-card-long blockquote p:last-child { margin-bottom: 0; }
+
+.voice-who-photo { display: flex; align-items: center; gap: 14px; }
+.voice-avatar {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 54% 28%;
+}
+.voice-who-text { display: block; }
