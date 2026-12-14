@@ -1749,3 +1749,23 @@ main:focus,
   object-fit: cover;
 }
 .voice-who-text { display: block; }
+
+/* In their words: audience groups */
+.voice-group { margin-top: 2.6rem; }
+.voice-group:first-of-type { margin-top: 1.8rem; }
+.voice-group-title {
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent, #164E45);
+  margin: 0 0 0.35rem;
+}
+.voice-group-note { margin: 0 0 1.1rem; opacity: 0.75; font-size: 0.95rem; }
+.voice-soon {
+  margin: 0;
+  padding: 1.1rem 1.2rem;
+  border: 1px dashed rgba(22, 78, 69, 0.3);
+  border-radius: 12px;
+  opacity: 0.75;
+  font-size: 0.95rem;
+}
