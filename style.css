@@ -1774,4 +1774,5 @@ main:focus,
 #voices > .container > .section-kicker,
 #voices > .container > .section-title,
 #voices > .container > .section-lede { text-align: center; }
+#voices > .container > .section-title,
 #voices > .container > .section-lede { margin-left: auto; margin-right: auto; }
