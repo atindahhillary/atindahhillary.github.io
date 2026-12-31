@@ -1776,3 +1776,21 @@ main:focus,
 #voices > .container > .section-lede { text-align: center; }
 #voices > .container > .section-title,
 #voices > .container > .section-lede { margin-left: auto; margin-right: auto; }
+
+/* In their words: the claim the testimonials evidence */
+.voice-claim {
+  max-width: 62ch;
+  margin: 0 auto 44px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(22, 78, 69, 0.18);
+  border-bottom: 1px solid rgba(22, 78, 69, 0.18);
+  text-align: center;
+}
+.voice-claim p { margin: 0; color: var(--ink-soft); }
+.voice-claim-label {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent, #164E45);
+  margin-bottom: 10px !important;
+}
