@@ -204,3 +204,15 @@
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
   window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 }
+
+// 2026 wrap popup: home page only, once per visitor
+(function () {
+  var d = document.getElementById('wrapPromo');
+  if (!d || !d.showModal) return;
+  try { if (localStorage.getItem('wrap2026Seen')) return; } catch (e) { return; }
+  function seen() { try { localStorage.setItem('wrap2026Seen', '1'); } catch (e) {} }
+  setTimeout(function () { d.showModal(); seen(); }, 1200);
+  var close = document.getElementById('wrapPromoClose');
+  if (close) close.addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+})();
