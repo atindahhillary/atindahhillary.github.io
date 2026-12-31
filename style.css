@@ -1797,6 +1797,7 @@ main:focus,
 
 /* 2026 wrap popup */
 .wrap-promo {
+  margin: auto;
   max-width: 420px;
   padding: 28px;
   border: 1px solid rgba(22, 78, 69, 0.15);
